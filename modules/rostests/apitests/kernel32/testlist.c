@@ -9,6 +9,7 @@ extern void func_DefaultActCtx(void);
 extern void func_DeviceIoControl(void);
 extern void func_DnsHostnameToComputerName(void);
 extern void func_dosdev(void);
+extern void func_DosPathToSessionPath(void);
 extern void func_EnumSystemCodePages(void);
 extern void func_FindActCtxSectionStringW(void);
 extern void func_FindFiles(void);
@@ -57,6 +58,7 @@ const struct test winetest_testlist[] =
     { "DeviceIoControl",             func_DeviceIoControl },
     { "DnsHostnameToComputerName",   func_DnsHostnameToComputerName },
     { "dosdev",                      func_dosdev },
+    { "DosPathToSessionPath",        func_DosPathToSessionPath },
     { "EnumSystemCodePages",         func_EnumSystemCodePages },
     { "FindActCtxSectionStringW",    func_FindActCtxSectionStringW },
     { "FindFiles",                   func_FindFiles },
